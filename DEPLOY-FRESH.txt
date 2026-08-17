@@ -1,0 +1,35 @@
+ELARA V12 — FRESH DEPLOYMENT
+
+A. SUPABASE
+1. Create a NEW Supabase project.
+2. Open SQL Editor.
+3. Paste and run fresh-install.sql.
+4. Under Authentication > Sign In / Providers, ensure Email is enabled.
+5. After Vercel deploys, set Authentication > URL Configuration:
+   Site URL = your Vercel URL
+   Redirect URL = your Vercel URL
+
+B. GITHUB
+1. Create a NEW repository (example: elara-production).
+2. Upload every file/folder from this package.
+3. Make sure src/main.jsx and src/styles.css stay inside src/.
+4. Commit to main.
+
+C. VERCEL
+1. Add New Project.
+2. Import the new GitHub repository.
+3. Framework preset should be Vite.
+4. Add:
+   VITE_SUPABASE_URL = your Supabase project URL
+   VITE_SUPABASE_ANON_KEY = your Supabase publishable key
+5. Deploy.
+
+D. TEST
+1. Create account.
+2. Sign in.
+3. Create company.
+4. Confirm company join key is visible.
+5. Confirm Sign out is visible.
+6. Create staffing block.
+7. Open Team Chat.
+8. Test employee join flow with a second account.

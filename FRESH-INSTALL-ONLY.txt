@@ -1,0 +1,11 @@
+ELARA V12 — FRESH INSTALL ONLY
+
+This package is for:
+- a brand-new Supabase project
+- a brand-new GitHub repository
+- a brand-new Vercel project
+
+Use only:
+fresh-install.sql
+
+There are no upgrade or repair scripts in this package.
